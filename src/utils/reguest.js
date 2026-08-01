@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import Subscribe from '../utils/subscribe'
 import Arrays from './arrays'
 import Storage from '../core/storage/storage'
@@ -653,3 +654,6 @@ function Request(){
 }
 
 export default Request
+=======
+export { default } from './request'
+>>>>>>> dc6ead1e (fix: fixs mistyping in source code)
